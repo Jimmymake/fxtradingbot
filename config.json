@@ -1,0 +1,67 @@
+{
+  "metaapi": {
+    "token": "eyJhbGciOiJSUzUxMiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI3ZWE1YTE5MTY2MTRkYTlkMWNjNjEwMjdiYjgxYjJlMSIsImFjY2Vzc1J1bGVzIjpbeyJpZCI6InRyYWRpbmctYWNjb3VudC1tYW5hZ2VtZW50LWFwaSIsIm1ldGhvZHMiOlsidHJhZGluZy1hY2NvdW50LW1hbmFnZW1lbnQtYXBpOnJlc3Q6cHVibGljOio6KiJdLCJyb2xlcyI6WyJyZWFkZXIiLCJ3cml0ZXIiXSwicmVzb3VyY2VzIjpbIio6JFVTRVJfSUQkOioiXX0seyJpZCI6Im1ldGFhcGktcmVzdC1hcGkiLCJtZXRob2RzIjpbIm1ldGFhcGktYXBpOnJlc3Q6cHVibGljOio6KiJdLCJyb2xlcyI6WyJyZWFkZXIiLCJ3cml0ZXIiXSwicmVzb3VyY2VzIjpbIio6JFVTRVJfSUQkOioiXX0seyJpZCI6Im1ldGFhcGktcnBjLWFwaSIsIm1ldGhvZHMiOlsibWV0YWFwaS1hcGk6d3M6cHVibGljOio6KiJdLCJyb2xlcyI6WyJyZWFkZXIiLCJ3cml0ZXIiXSwicmVzb3VyY2VzIjpbIio6JFVTRVJfSUQkOioiXX0seyJpZCI6Im1ldGFhcGktcmVhbC10aW1lLXN0cmVhbWluZy1hcGkiLCJtZXRob2RzIjpbIm1ldGFhcGktYXBpOndzOnB1YmxpYzoqOioiXSwicm9sZXMiOlsicmVhZGVyIiwid3JpdGVyIl0sInJlc291cmNlcyI6WyIqOiRVU0VSX0lEJDoqIl19LHsiaWQiOiJtZXRhc3RhdHMtYXBpIiwibWV0aG9kcyI6WyJtZXRhc3RhdHMtYXBpOnJlc3Q6cHVibGljOio6KiJdLCJyb2xlcyI6WyJyZWFkZXIiLCJ3cml0ZXIiXSwicmVzb3VyY2VzIjpbIio6JFVTRVJfSUQkOioiXX0seyJpZCI6InJpc2stbWFuYWdlbWVudC1hcGkiLCJtZXRob2RzIjpbInJpc2stbWFuYWdlbWVudC1hcGk6cmVzdDpwdWJsaWM6KjoqIl0sInJvbGVzIjpbInJlYWRlciIsIndyaXRlciJdLCJyZXNvdXJjZXMiOlsiKjokVVNFUl9JRCQ6KiJdfSx7ImlkIjoiY29weWZhY3RvcnktYXBpIiwibWV0aG9kcyI6WyJjb3B5ZmFjdG9yeS1hcGk6cmVzdDpwdWJsaWM6KjoqIl0sInJvbGVzIjpbInJlYWRlciIsIndyaXRlciJdLCJyZXNvdXJjZXMiOlsiKjokVVNFUl9JRCQ6KiJdfSx7ImlkIjoibXQtbWFuYWdlci1hcGkiLCJtZXRob2RzIjpbIm10LW1hbmFnZXItYXBpOnJlc3Q6ZGVhbGluZzoqOioiLCJtdC1tYW5hZ2VyLWFwaTpyZXN0OnB1YmxpYzoqOioiXSwicm9sZXMiOlsicmVhZGVyIiwid3JpdGVyIl0sInJlc291cmNlcyI6WyIqOiRVU0VSX0lEJDoqIl19LHsiaWQiOiJiaWxsaW5nLWFwaSIsIm1ldGhvZHMiOlsiYmlsbGluZy1hcGk6cmVzdDpwdWJsaWM6KjoqIl0sInJvbGVzIjpbInJlYWRlciJdLCJyZXNvdXJjZXMiOlsiKjokVVNFUl9JRCQ6KiJdfV0sImlnbm9yZVJhdGVMaW1pdHMiOmZhbHNlLCJ0b2tlbklkIjoiMjAyMTAyMTMiLCJpbXBlcnNvbmF0ZWQiOmZhbHNlLCJyZWFsVXNlcklkIjoiN2VhNWExOTE2NjE0ZGE5ZDFjYzYxMDI3YmI4MWIyZTEiLCJpYXQiOjE3NzA2NTY5NTQsImV4cCI6MTc3MTI2MTc1NH0.Wpopf0WkvS9yjueDyhKPFjiLALWspRlpE9Ho8OrmeHoqnOX6PO8ryF0RUmidpFmxME3syKn8yjoRHkwTFYbhE2M8pEFDGboC7Tc76bGizLtLG4E58CTO93Ac_t8bBSByxXnToahMO6Use4SgRnBmpVUv6R793Bxl__Z91kqFv1aof20_yGeJPgEs3gsYyXLT1Z2bDCiHc2V-xIyj5FAczxJrP2GPpUt-CZec25eKKTuXi_-aXZQ5bNDdWUxyk3vHEFqJvDE2jRH65TAxIWcijxn7aoUudcQeX8kcNf4a8xg968tgm8UemnuLTqBBbL1g44yuUrd0aukN_HrxzXNhPmCh8fFJ3LzY9UzdCb1qoNwZiq730XWi9GHu98B97wPsOt3m68Dkxu2GmvPsUdcU3HpNGBmquFtKhDzLx_90QEuL_Ch6ysi3YpFpn4RZwjscj7GOoHiiSzaM__uVl-_7zg4QFUb9NeHM0souEsvUlfMPwy5gsMNCGatXTIBYASWj-knBR5mmy1MIauSkZoA6eKLtzkL7OUSFPJPfEr6PKKxv97CeXYr0FuCC6TmB_c1z9zcBcVR69HMf-qoqisQiOmKh4ise-z6BfWQbKgHw74J21CIDx5BsCFmsMNqYI-zvRvFGo95S8vNLtzNLUgbWYlxGG7QeTt1UFGpETDXW_9c",
+    "account_id": "025e0bda-af49-421f-8c0b-11dbcad62ee9",
+    "timeout": 30000,
+    "retry_attempts": 3,
+    "retry_delay": 5000
+  },
+  "trading": {
+    "symbols": [
+      "EURUSD",
+      "XAUUSD",
+      "GBPUSD",
+      "USDJPY",
+      "AUDUSD",
+      "USDCAD"
+    ],
+    "max_pairs": 6,
+    "lot_size": 0.3,
+    "stop_loss_pips": 70,
+    "take_profit_pips": 80,
+    "pair_selection_method": "performance",
+    "rebalance_hours": 24
+  },
+  "strategy": {
+    "fast_period": 10,
+    "slow_period": 30,
+    "evaluation_interval": 120,
+    "min_trade_interval": 300,
+    "volatility_threshold": 0.001,
+    "trend_confirmation_periods": 3,
+    "active_strategies": [
+      "trend_following",
+      "mean_reversion",
+      "breakout",
+      "scalping"
+    ],
+    "strategy_weights": {
+      "mean_reversion": 0.5,
+      "breakout": 0.3,
+      "scalping": 0.2
+    },
+    "connection_retry_delay": 10,
+    "max_connection_retries": 5,
+    "carry_bias": {},
+    "correlation_pairs": {},
+    "adx_min": 0,
+    "session_trading_only": false,
+    "session_start_utc": 8,
+    "session_end_utc": 17
+  },
+  "risk": {
+    "max_open_trades": 3,
+    "daily_loss_limit": 50.0,
+    "max_drawdown_percent": 3.0,
+    "stop_trading_on_loss": true,
+    "risk_per_trade_percent": 1.0,
+    "max_position_size": 0.2,
+    "use_atr_stops": true,
+    "atr_multiplier": 2.0
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "trading.log",
+    "console": true
+  }
+}
