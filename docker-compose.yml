@@ -1,0 +1,14 @@
+# Run: docker compose up -d
+# Build: docker compose build
+# Logs: docker compose logs -f trading-bot
+# To persist logs, set "logging": { "file": "logs/trading.log" } in config.json
+services:
+  trading-bot:
+    build: .
+    container_name: trading-bot
+    restart: unless-stopped
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./logs:/app/logs
+    environment:
+      - TZ=UTC

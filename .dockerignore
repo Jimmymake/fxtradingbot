@@ -1,0 +1,27 @@
+# Virtual env and caches
+trading_bot_env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Git and IDE
+.git/
+.gitignore
+.cursor/
+*.swp
+*.swo
+
+# Logs and local state
+*.log
+logs/
+
+# Optional: keep config out of image so you always mount it (uncomment to exclude)
+# config.json
+
+# Docs and extras (not needed to run)
+*.md
+!README*.md
